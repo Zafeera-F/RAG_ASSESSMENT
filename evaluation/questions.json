@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "category": "simple_factual",
+    "question": "What is the definition of static pressure?"
+  },
+  {
+    "id": 2,
+    "category": "simple_factual",
+    "question": "What is dynamic pressure in aviation?"
+  },
+  {
+    "id": 3,
+    "category": "simple_factual",
+    "question": "What is pitot pressure?"
+  },
+  {
+    "id": 4,
+    "category": "simple_factual",
+    "question": "What instruments use static pressure only?"
+  },
+  {
+    "id": 5,
+    "category": "simple_factual",
+    "question": "What instruments use both pitot and static pressure?"
+  },
+  {
+    "id": 6,
+    "category": "simple_factual",
+    "question": "What is the purpose of a pitot tube?"
+  },
+  {
+    "id": 7,
+    "category": "simple_factual",
+    "question": "What is position error in a pitot-static system?"
+  },
+  {
+    "id": 8,
+    "category": "simple_factual",
+    "question": "What is manoeuvre-induced error?"
+  },
+  {
+    "id": 9,
+    "category": "simple_factual",
+    "question": "What are the advantages of static vents?"
+  },
+  {
+    "id": 10,
+    "category": "simple_factual",
+    "question": "What is the function of a pitot heater?"
+  },
+  {
+    "id": 11,
+    "category": "simple_factual",
+    "question": "What is indicated airspeed (IAS)?"
+  },
+  {
+    "id": 12,
+    "category": "simple_factual",
+    "question": "What is true airspeed (TAS)?"
+  },
+  {
+    "id": 13,
+    "category": "simple_factual",
+    "question": "What is Mach number?"
+  },
+  {
+    "id": 14,
+    "category": "simple_factual",
+    "question": "What is the purpose of an Air Data Computer (ADC)?"
+  },
+  {
+    "id": 15,
+    "category": "simple_factual",
+    "question": "What is the definition of terrestrial magnetism?"
+  },
+  {
+    "id": 16,
+    "category": "simple_factual",
+    "question": "What is gyroscopic precession?"
+  },
+  {
+    "id": 17,
+    "category": "simple_factual",
+    "question": "What is rigidity in space?"
+  },
+  {
+    "id": 18,
+    "category": "simple_factual",
+    "question": "What is the purpose of an artificial horizon?"
+  },
+  {
+    "id": 19,
+    "category": "simple_factual",
+    "question": "What is the function of a turn coordinator?"
+  },
+  {
+    "id": 20,
+    "category": "simple_factual",
+    "question": "What is a Flight Management System (FMS)?"
+  },
+  {
+    "id": 21,
+    "category": "applied_scenario",
+    "question": "What should a pilot do if the pitot tube becomes blocked during flight?"
+  },
+  {
+    "id": 22,
+    "category": "applied_scenario",
+    "question": "How would an altimeter behave if the static port becomes blocked?"
+  },
+  {
+    "id": 23,
+    "category": "applied_scenario",
+    "question": "What indications would appear if both pitot and static sources failed?"
+  },
+  {
+    "id": 24,
+    "category": "applied_scenario",
+    "question": "How should a pilot respond to unreliable airspeed indications?"
+  },
+  {
+    "id": 25,
+    "category": "applied_scenario",
+    "question": "What actions should be taken if icing forms on the pitot probe?"
+  },
+  {
+    "id": 26,
+    "category": "applied_scenario",
+    "question": "How should a pilot use the alternate static source system?"
+  },
+  {
+    "id": 27,
+    "category": "applied_scenario",
+    "question": "How can manoeuvre-induced error affect instrument readings during climb?"
+  },
+  {
+    "id": 28,
+    "category": "applied_scenario",
+    "question": "What checks should be performed on the pitot-static system before flight?"
+  },
+  {
+    "id": 29,
+    "category": "applied_scenario",
+    "question": "How should a pilot respond to gyro instrument failure in IFR conditions?"
+  },
+  {
+    "id": 30,
+    "category": "applied_scenario",
+    "question": "What procedure should be followed if the vacuum system fails?"
+  },
+  {
+    "id": 31,
+    "category": "applied_scenario",
+    "question": "How can cross-checking instruments help detect instrument failure?"
+  },
+  {
+    "id": 32,
+    "category": "applied_scenario",
+    "question": "What should a pilot do if the directional gyro drifts excessively?"
+  },
+  {
+    "id": 33,
+    "category": "applied_scenario",
+    "question": "How should a pilot interpret GPWS warnings during approach?"
+  },
+  {
+    "id": 34,
+    "category": "applied_scenario",
+    "question": "What actions are required after a TCAS resolution advisory?"
+  },
+  {
+    "id": 35,
+    "category": "applied_scenario",
+    "question": "How should a pilot respond to a stall warning indication?"
+  },
+  {
+    "id": 36,
+    "category": "applied_scenario",
+    "question": "What should be done if the air temperature probe gives abnormal readings?"
+  },
+  {
+    "id": 37,
+    "category": "applied_scenario",
+    "question": "How can a pilot identify static source blockage symptoms?"
+  },
+  {
+    "id": 38,
+    "category": "applied_scenario",
+    "question": "What is the correct response to an autopilot malfunction?"
+  },
+  {
+    "id": 39,
+    "category": "applied_scenario",
+    "question": "How should a pilot manage flight using standby instruments only?"
+  },
+  {
+    "id": 40,
+    "category": "applied_scenario",
+    "question": "How do electronic flight displays improve situational awareness?"
+  },
+  {
+    "id": 41,
+    "category": "higher_order_reasoning",
+    "question": "Compare analogue cockpit instruments with glass cockpit displays."
+  },
+  {
+    "id": 42,
+    "category": "higher_order_reasoning",
+    "question": "Analyze the relationship between temperature, air density, and aircraft performance."
+  },
+  {
+    "id": 43,
+    "category": "higher_order_reasoning",
+    "question": "Explain how pressure errors affect pitot-static instrument accuracy."
+  },
+  {
+    "id": 44,
+    "category": "higher_order_reasoning",
+    "question": "Compare the advantages and limitations of mechanical and electronic flight instruments."
+  },
+  {
+    "id": 45,
+    "category": "higher_order_reasoning",
+    "question": "Why are gyroscopic instruments essential for IFR flying?"
+  },
+  {
+    "id": 46,
+    "category": "higher_order_reasoning",
+    "question": "How does turbulence affect static pressure measurement?"
+  },
+  {
+    "id": 47,
+    "category": "higher_order_reasoning",
+    "question": "Evaluate the importance of redundancy in aircraft instrumentation systems."
+  },
+  {
+    "id": 48,
+    "category": "higher_order_reasoning",
+    "question": "Explain the aerodynamic and operational effects of unreliable airspeed indications."
+  },
+  {
+    "id": 49,
+    "category": "higher_order_reasoning",
+    "question": "How do Air Data Computers improve flight safety and accuracy?"
+  },
+  {
+    "id": 50,
+    "category": "higher_order_reasoning",
+    "question": "Analyze the advantages of EFIS over conventional instrument panels."
+  }
+]

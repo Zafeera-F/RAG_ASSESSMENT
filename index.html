@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aviation RAG Chat</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 h-screen flex flex-col">
+
+    <header class="bg-blue-600 text-white p-4 shadow-lg">
+        <h1 class="text-xl font-bold">Aviation Document Assistant</h1>
+        <p class="text-xs opacity-80">Level 2: Confidence & Routing Enabled</p>
+    </header>
+
+    <div id="chat-window" class="flex-1 overflow-y-auto p-4 space-y-4">
+        <div class="bg-blue-100 p-3 rounded-lg max-w-xs text-sm">
+            Hello! I am your aviation assistant. Ask me anything about the uploaded documents.
+        </div>
+    </div>
+
+    <div class="p-4 bg-white border-t border-gray-200">
+        <div class="flex space-x-2">
+            <input type="text" id="user-input" placeholder="Ask about aviation manuals..." 
+                   class="flex-1 border rounded-full px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+            <button onclick="askQuestion()" id="send-btn" 
+                    class="bg-blue-600 text-white px-6 py-2 rounded-full font-semibold hover:bg-blue-700 transition">
+                Send
+            </button>
+        </div>
+    </div>
+
+    <script>
+        const chatWindow = document.getElementById('chat-window');
+        const userInput = document.getElementById('user-input');
+
+        async function askQuestion() {
+            const question = userInput.value.trim();
+            if (!question) return;
+
+            // Append User Message
+            appendMessage(question, 'user');
+            userInput.value = '';
+
+            try {
+                const response = await fetch('http://127.0.0.1:8000/ask', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ question: question, debug: true })
+                });
+
+                const data = await response.json();
+                
+                // Construct Answer with Citations and Level 2 Metadata
+                let botHtml = `<p>${data.answer}</p>`;
+                
+                if (data.citations && data.citations.length > 0) {
+                    botHtml += `<div class="mt-2 text-xs font-bold text-gray-600">Citations:</div>`;
+                    data.citations.forEach(c => {
+                        botHtml += `<div class="text-xs italic text-gray-500">- ${c.document_name}, Page ${c.page_number}</div>`;
+                    });
+                }
+
+                // Level 2 Metadata display
+                botHtml += `<div class="mt-2 pt-2 border-t border-gray-200 text-[10px] text-gray-400">
+                    Confidence: ${(data.confidence_score * 100).toFixed(1)}% | Route: ${data.routing_decision}
+                </div>`;
+
+                appendMessage(botHtml, 'bot');
+
+            } catch (error) {
+                appendMessage("Error connecting to the API. Make sure the server is running.", 'bot');
+            }
+        }
+
+        function appendMessage(content, sender) {
+            const div = document.createElement('div');
+            div.className = sender === 'user' 
+                ? "bg-blue-600 text-white p-3 rounded-lg max-w-xs self-end ml-auto text-sm" 
+                : "bg-gray-200 text-gray-800 p-3 rounded-lg max-w-md text-sm shadow-sm";
+            div.innerHTML = content;
+            chatWindow.appendChild(div);
+            chatWindow.scrollTop = chatWindow.scrollHeight;
+        }
+
+        // Allow 'Enter' key to send
+        userInput.addEventListener("keypress", (e) => {
+            if (e.key === "Enter") askQuestion();
+        });
+    </script>
+</body>
+</html>
